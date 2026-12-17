@@ -1,0 +1,161 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "campus": "Naviniti Campus",
+    "origin_lat": 15.8176,
+    "origin_lng": 78.0408,
+    "note": "PLACEHOLDER — replace coordinates with your real campus paths"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1,
+        "name": "Main Gate Road",
+        "type": "ROAD"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [78.0400, 15.8165],
+          [78.0408, 15.8176]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 2,
+        "name": "Admin to Academic",
+        "type": "ROAD"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [78.0408, 15.8176],
+          [78.0415, 15.8185]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 3,
+        "name": "Circle Road East",
+        "type": "ROAD"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [78.0408, 15.8176],
+          [78.0420, 15.8180]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 4,
+        "name": "Circle Road North",
+        "type": "ROAD"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [78.0420, 15.8180],
+          [78.0415, 15.8190]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 100,
+        "name": "Library Walkway",
+        "type": "WALKWAY"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [78.0410, 15.8178],
+          [78.0412, 15.8182]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 101,
+        "name": "Canteen Path",
+        "type": "WALKWAY"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [78.0405, 15.8173],
+          [78.0410, 15.8170]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 102,
+        "name": "Hostel Road",
+        "type": "WALKWAY"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [78.0408, 15.8190],
+          [78.0408, 15.8195]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 103,
+        "name": "Sports Ground Path",
+        "type": "WALKWAY"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [78.0415, 15.8160],
+          [78.0420, 15.8165]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 200,
+        "name": "CSE Block Entry",
+        "type": "WALKWAY"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [78.0413, 15.8183],
+          [78.0413, 15.8185]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 201,
+        "name": "ECE Block Entry",
+        "type": "WALKWAY"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [78.0416, 15.8183],
+          [78.0416, 15.8185]
+        ]
+      }
+    }
+  ]
+}
